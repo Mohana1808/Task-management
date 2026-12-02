@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.db-password
+
+# Dependencies
+node_modules/
+
+# Build files
+build/
+dist/
+
+# Logs
+*.log
+
+# Backup files
+*.save
+frontend-old/
+
+# OS files
+.DS_Store
+Thumbs.db
+

@@ -1,0 +1,30 @@
+services:
+  frontend:
+    build: ./frontend
+    container_name: task-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    container_name: task-backend
+    ports:
+      - "5000:5000"
+    environment:
+      DB_HOST: task-db-18
+      DB_PORT: 5432
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_USER: postgres
+
+      DB_NAME: task_db
+
+
+
+
+networks:
+  default:
+    name: task-network
+    external: true
