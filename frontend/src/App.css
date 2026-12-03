@@ -87,7 +87,7 @@ button:hover {
 }
 
 .delete-btn {
-  background: #d32f2f;
+  background: lightred;
 }
 
 .delete-btn:hover {
