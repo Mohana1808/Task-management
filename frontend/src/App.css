@@ -46,7 +46,7 @@ button {
   padding: 12px;
   border: none;
   border-radius: 5px;
-  background: lightblue;
+  background: darkblue;
   color: white;
   font-size: 15px;
   cursor: pointer;
@@ -87,7 +87,7 @@ button:hover {
 }
 
 .delete-btn {
-  background: lightred;
+  background:red;
 }
 
 .delete-btn:hover {
