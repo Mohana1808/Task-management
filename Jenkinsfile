@@ -97,6 +97,16 @@ pipeline {
                 '''
             }
         }
+
+stage('Clean Old Docker Images') {
+    steps {
+        sh '''
+            echo "Removing unused dangling images..."
+            docker image prune -f
+            echo "Docker image cleanup completed"
+        '''
+    }
+}
     }
 
     post {
