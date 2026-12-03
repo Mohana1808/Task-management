@@ -21,7 +21,7 @@ body {
 
 h1 {
   text-align: center;
-  color: #263238;
+  color: black;
 }
 
 h2 {
@@ -54,6 +54,7 @@ button {
 
 button:hover {
   background: #125ca1;
+  padding:15px;
 }
 
 .task {
